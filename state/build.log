@@ -3,9 +3,10 @@ Feed: AP News
 Feed: NPR News
   10 new article(s), 10 full-text fetched
 Feed: BBC World
-  17 new article(s), 17 full-text fetched
+  26 new article(s), 26 full-text fetched
 Feed: Ars Technica
-  15 new article(s), 0 full-text fetched
+  14 new article(s), 0 full-text fetched
 Feed: Hacker News
-  15 new article(s), 15 full-text fetched
-Wrote /home/runner/work/news-reader/news-reader/daily.epub and /home/runner/work/news-reader/news-reader/archive/12-09-2026.epub (57 articles)
+  ERROR fetching feed: 502 Server Error: Bad Gateway for url: https://hnrss.org/frontpage?count=15
+Wrote /home/runner/work/news-reader/news-reader/daily.epub and /home/runner/work/news-reader/news-reader/archive/12-10-2026.epub (50 articles)
+WARNING: 1 feed(s) failed — see build-report.md
