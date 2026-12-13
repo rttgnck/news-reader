@@ -3,9 +3,25 @@ Feed: AP News
 Feed: NPR News
   10 new article(s), 10 full-text fetched
 Feed: BBC World
-  18 new article(s), 18 full-text fetched
+  17 new article(s), 17 full-text fetched
 Feed: Ars Technica
-  13 new article(s), 0 full-text fetched
+  1 new article(s), 0 full-text fetched
 Feed: Hacker News
-  15 new article(s), 13 full-text fetched
-Wrote /home/runner/work/news-reader/news-reader/daily.epub and /home/runner/work/news-reader/news-reader/archive/12-12-2026.epub (56 articles)
+error getting summary: 
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/readability/readability.py", line 259, in summary
+    self._html(True)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/readability/readability.py", line 180, in _html
+    self.html = self._parse(self.input)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/readability/readability.py", line 193, in _parse
+    doc, self.encoding = build_doc(input)
+                         ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/readability/htmls.py", line 20, in build_doc
+    doc = lxml.html.document_fromstring(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/lxml/html/__init__.py", line 742, in document_fromstring
+    raise etree.ParserError(
+lxml.etree.ParserError: Document is empty
+  15 new article(s), 12 full-text fetched
+Wrote /home/runner/work/news-reader/news-reader/daily.epub and /home/runner/work/news-reader/news-reader/archive/12-13-2026.epub (43 articles)
