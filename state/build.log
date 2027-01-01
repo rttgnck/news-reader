@@ -3,9 +3,10 @@ Feed: AP News
 Feed: NPR News
   10 new article(s), 10 full-text fetched
 Feed: BBC World
-  24 new article(s), 24 full-text fetched
+  16 new article(s), 16 full-text fetched
 Feed: Ars Technica
-  4 new article(s), 0 full-text fetched
+  2 new article(s), 0 full-text fetched
 Feed: Hacker News
-  15 new article(s), 15 full-text fetched
-Wrote /home/runner/work/news-reader/news-reader/daily.epub and /home/runner/work/news-reader/news-reader/archive/12-31-2026.epub (53 articles)
+    sanitize failed (All strings must be XML compatible: Unicode or ASCII, no NULL bytes or control characters); falling back to escaped text
+  15 new article(s), 12 full-text fetched
+Wrote /home/runner/work/news-reader/news-reader/daily.epub and /home/runner/work/news-reader/news-reader/archive/01-01-2027.epub (43 articles)
